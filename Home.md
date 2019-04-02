@@ -14,8 +14,8 @@ CREATE TABLE IF NOT EXISTS users (
 CREATE TABLE IF NOT EXISTS messages (
     id INT AUTO_INCREMENT,
     message TEXT NULL,
-    start_date DATE,
-    update_date DATE,
+    start_date DATETIME,
+    update_date DATETIME,
     author VARCHAR(255) NOT NULL,
     PRIMARY KEY (id)
 )  ENGINE=INNODB DEFAULT CHARSET=utf8;
